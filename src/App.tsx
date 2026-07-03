@@ -24,7 +24,7 @@ export default function App() {
 
   return (
     <main className="app">
-      <h1>Labinate App Template</h1>
+      <h1>Tally</h1>
       <p className="count">{count}</p>
       <div className="actions">
         <button onClick={increment}>+1</button>
